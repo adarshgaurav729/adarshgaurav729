@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Adarsh Gaurav</h1>
 <h3 align="center">B.Tech Student at BIST | Class of 2030 | Web Developer</h3>
 
-- 🌱 I'm currently learning **MySQL**
+- 🌱 I'm currently learning **BACKEND**
 - 📫 How to reach me: [LinkedIn - Adarsh Gaurav](https://www.linkedin.com/in/adarsh-gaurav-559740322/)
 
 <h3 align="left">Connect with me:</h3>
