@@ -29,3 +29,5 @@
 
 <h3 align="left">GitHub Streak:</h3>
 <p align="center"><img src="https://streak-stats.demolab.com/?user=adarshgaurav729" alt="GitHub streak of adarshgaurav729"/></p>
+<h3 align="left">Most Used Languages:</h3>
+<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=adarshgaurav729&layout=compact&langs_count=8" alt="Most used languages of adarshgaurav729"/></p>
